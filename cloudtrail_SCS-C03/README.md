@@ -2,7 +2,7 @@
 
 AWS Certified Security – Specialty (SCS-C03) hands-on lab, designed for a
 four-hour Pluralsight AWS sandbox session. Primary objective: Domain 1
-(Detection), particularly trail configuration, log storage, and troubleshooting.
+(Detection), particularly trail configuration, log storage, and troubleshooting. This is the base set up!
 
 ## 1. What Terraform provisions
 
